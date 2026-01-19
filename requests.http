@@ -12,7 +12,7 @@ POST http://localhost:8080/apis/v1/software-engineers/engineers
 Content-Type: application/json
 
 {
-  "fname": "George",
+  "fname": "Yianni",
   "sname": "Charalambous",
   "techStack": ["Java"]
 }
